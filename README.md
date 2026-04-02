@@ -17,7 +17,7 @@ top hiring companies via an interactive Streamlit dashboard.
 Python | BeautifulSoup | Requests | SQLite | Pandas | Plotly | Streamlit
 
 ## 🚀 Live Demo
-[Click here to view live dashboard](YOUR_STREAMLIT_URL)
+[Click here to view live dashboard](https://job-market-analyzer-zd6dxxktuhdgv7jctdb8m9.streamlit.app)
 
 ## ▶️ Run Locally
 ```bash
